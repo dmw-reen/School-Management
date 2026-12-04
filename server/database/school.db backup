@@ -1,0 +1,71 @@
+◧
+SQLite
+school.db
+↻
+Refresh
++
+Query
++
+Row
+✓
+Commit
+↩
+Rollback
+Export ▾
+Schema
+SQLite
+Search tables…
+
+▼
+Tables (13)
+
+academic_years
+4
+
+attendance
+6
+
+class_subjects
+0
+
+class_teachers
+2
+
+classes
+13
+
+fees
+3
+
+school_settings
+1
+
+student_class_history
+2
+
+students
+6
+
+subjects
+1
+
+teacher_subjects
+2
+
+teachers
+2
+
+users
+4
+
+▶
+Indexes (1)
+Data
+Query
+Structure
+Search all columns…
+Column filters
+	1	2026	1	2026-12-01 07:33:13	2026-01-01	2026-12-31
+	2	2027	0	2026-12-01 07:41:40	2027-01-01	2027-12-31
+	3	2028	0	2026-12-01 07:57:01	2028-01-01	2028-12-31
+	4	2025	0	2026-12-02 06:53:06	2025-01-01	2025-12-31
